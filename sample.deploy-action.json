@@ -1,0 +1,8 @@
+{
+  "service": "web-frontend",
+  "target_environment": "production",
+  "artifact_ref": "ghcr.io/acme/web-frontend:sha-9b2c5f1",
+  "commit_sha": "9b2c5f1f44b8346fcb0e65d2a4de921de4438d10",
+  "deploy_command": "vercel deploy --prod",
+  "change_summary": "Promote the current release candidate to production after smoke-check completion."
+}

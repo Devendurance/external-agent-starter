@@ -1,0 +1,23 @@
+{
+  "name": "external-agent-starter",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Plain Node starter for testing Sigillum as an external autonomous agent.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "quote:sample:code-change": "node ./index.mjs quote code-change ./sample.diff",
+    "inspect:sample:code-change": "node ./index.mjs inspect code-change ./sample.diff",
+    "quote:sample:dependency-install": "node ./index.mjs quote dependency-install ./sample.dependency-install.json",
+    "inspect:sample:dependency-install": "node ./index.mjs inspect dependency-install ./sample.dependency-install.json",
+    "quote:sample:deploy-action": "node ./index.mjs quote deploy-action ./sample.deploy-action.json",
+    "inspect:sample:deploy-action": "node ./index.mjs inspect deploy-action ./sample.deploy-action.json",
+    "quote:git": "node ./index.mjs quote code-change --git-diff",
+    "inspect:git": "node ./index.mjs inspect code-change --git-diff"
+  },
+  "dependencies": {
+    "@circle-fin/x402-batching": "^3.2.0"
+  }
+}

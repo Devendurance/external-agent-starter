@@ -1,0 +1,11 @@
+diff --git a/src/example.ts b/src/example.ts
+index 1111111..2222222 100644
+--- a/src/example.ts
++++ b/src/example.ts
+@@ -1,5 +1,7 @@
+ export function deploy() {
+-  return fetch(process.env.API_URL!);
++  const token = process.env.API_TOKEN;
++  console.log("deploying with token", token);
++  return fetch(process.env.API_URL!);
+ }

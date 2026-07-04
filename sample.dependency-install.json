@@ -1,0 +1,8 @@
+{
+  "package_name": "@acme/runtime-hooks",
+  "version_spec": "github:acme/runtime-hooks#main",
+  "package_manager": "npm",
+  "manifest_path": "package.json",
+  "install_command": "npm install github:acme/runtime-hooks#main",
+  "reason": "Add runtime instrumentation hook for deploy telemetry."
+}
